@@ -6,15 +6,17 @@ See part4/README.md for the final application and verification. Part II and III 
 
 ## GitHub submission steps
 
-Create a private GitHub repository (share with the instructor/grader as required), named e.g. database-systems-project. Extract this ZIP to a folder and run Git inside that folder:
+GitHub repository: https://github.com/Hazel12304/database-systems-project-fa26
+
+Share the private repository with the instructor/grader as required. If uploading from a fresh extracted folder, run Git inside that folder:
 
 ```powershell
 git init
 git add .
 git commit -m "Final Database Systems project"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/database-systems-project.git
+git remote add origin https://github.com/Hazel12304/database-systems-project-fa26.git
 git push -u origin main
 ```
 
-Before pushing, inspect the staged contents and remove any credentials, real personal data or transient files; use repository access controls appropriate to the class. Edit the GitHub URL field in Part4_Report.docx to the real repository URL, verify the grader can access it, then re-zip for Brightspace.
+Before pushing, inspect the staged contents and remove any credentials, real personal data or transient files; use repository access controls appropriate to the class. The report now includes the repository URL. Verify the grader can access the repository, confirm all files have been pushed, and submit the final ZIP to Brightspace.
