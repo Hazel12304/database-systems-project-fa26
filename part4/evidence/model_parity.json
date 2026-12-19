@@ -1,0 +1,6 @@
+{
+  "rows": 12000,
+  "maximum_absolute_error_vs_rounded_part3_scores": 4.9996403621244134e-05,
+  "errors_within_0.000051": 12000,
+  "model": "uw-risk-v1.0"
+}

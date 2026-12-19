@@ -1,0 +1,15 @@
+PASS Quote creates persistent Contract, Benefit, Premium, Document, Score and audit
+PASS New OCR version changes score; original retained; premium unchanged
+PASS Invalid transition rejected
+PASS Human bind then issue updates original Contract
+PASS Invalid document rolls back all quote writes
+PASS Unchanged baseline source skips retraining
+PIPELINE {"source_hash": "ce2f98bce961a802d214a6a77a9e38eea452123d9a4cb59afe7e80993cca3155", "modelversion": "uw-risk-p4-ce2f98bce961", "status": "ACTIVATED_DEMO", "checked_at": "2026-12-19T02:20:47+00:00"}
+PASS Changed source triggers model version and validates candidate
+PASS Quoted contracts rescored; issued policy retains prior model history
+PASS Repeated source hash is idempotent
+PASS Invalid training source retains active registry
+PASS Foreign-key integrity
+OPTIMIZATION {"latest_score_plan": [{"id": 5, "parent": 0, "notused": 61, "detail": "SEARCH p4_score USING INDEX ix_p4_score_contract (contractid=?)"}], "county_year_scan_plan": [{"id": 2, "parent": 0, "notused": 216, "detail": "SCAN IndicatorObservation"}], "county_year_indexed_plan": [{"id": 3, "parent": 0, "notused": 61, "detail": "SEARCH IndicatorObservation USING INDEX ix_p4_obs_county_year (CountyFIPS=? AND DataYear=?)"}], "median_ms_scan": 3.3705499954521656, "median_ms_indexed": 0.02400000812485814, "repeats": 100, "observations": 57218}
+PASS Latest-score path uses composite index
+PASS 12 integration checks

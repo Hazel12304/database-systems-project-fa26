@@ -1,0 +1,7 @@
+**/__pycache__/
+**/*.pyc
+part4/runtime/
+p4_verify_*/
+.env
+*.env
+.venv/
