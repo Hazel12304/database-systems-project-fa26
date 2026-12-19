@@ -53,7 +53,7 @@ The additive migration is part4/schema/08_workflow.sql. It creates only Part IV 
 - schema/08_workflow.sql: additive ODS tables and indexes.
 - data/ods_seed.sqlite: untouched supplied Part II demo ODS (public data and synthetic rows).
 - tests/integration.py and evidence/: reproducible tests, plans, metrics and UI render screenshots.
-- ../part2 and ../part3: earlier deliverables and source assets. Part I original conceptual artifact was not supplied in the local workspace; Part II/III retain the inherited model and schema.
+- ../part2 and ../part3: earlier deliverables and source assets. part1 contains the original Part I project report. Parts II and III retain the inherited model and schema.; Part II/III retain the inherited model and schema.
 
 ## Safety and limitations
 

@@ -1,9 +1,8 @@
-# NYU Database Systems Final Project (Parts II–IV)
+# NYU Database Systems Final Project (Parts I–IV)
 
 Team: Chuwen Zhang (cz3781), Huiying Li (hl7001).
 
-See part4/README.md for the final application and verification. Part II and III original files are retained. The Part I original submission must be added if available; schema and conceptual decisions are inherited through Parts II and III.
-
+See part4/README.md for the final application and verification. Part II and III original files are retained. The repository includes the original Part I report and final deliverables for Parts II, III, and IV.
 ## GitHub submission steps
 
 GitHub repository: https://github.com/Hazel12304/database-systems-project-fa26
